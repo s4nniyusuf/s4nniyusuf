@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <a href="mailto:ysanni560@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://linkedin.com/in/sanniyusuf">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://x.com/s4nni_yusuf">X</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="assets/Sanni%20Yusuf%27s%20Resume.pdf">Resume</a>
+  <a href="mailto:ysanni560@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://linkedin.com/in/sanniyusuf">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://x.com/s4nni_yusuf">X</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://drive.google.com/file/d/1Z8lll9k5TfSGeyrxCUwQPjsdfFN1-KEe/view?usp=sharing">Resume</a>
 </p>
 
 <p>
