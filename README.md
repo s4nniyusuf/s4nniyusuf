@@ -1,11 +1,11 @@
-<picture>
+﻿<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banners/header-light.svg">
   <img src="./assets/banners/header-light.svg" alt="Sanni Yusuf. Nigerian AI Engineer building practical AI systems, AI Agents and NLP applications. Open to AI/ML engineering opportunities." width="100%">
 </picture>
 
 <p align="center">
-  <a href="mailto:ysanni560@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://linkedin.com/in/sanniyusuf">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://x.com/s4nni_yusuf">X</a>
+  <a href="mailto:ysanni560@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://linkedin.com/in/sanniyusuf">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://x.com/s4nni_yusuf">X</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="assets/Sanni-Yusuf-Resume.pdf">Resume</a>
 </p>
 
 <p>
@@ -27,7 +27,7 @@
 
 Issues, feedback and pull requests are welcome. Each project's README covers setup and current scope.
 
-<!-- ## Stack
+## Stack
 
 <p>
   <img src="assets/stack/python.svg" alt="Python" title="Python" width="32" height="32" />&nbsp;
@@ -40,8 +40,8 @@ Issues, feedback and pull requests are welcome. Each project's README covers set
 
 **Language and data:** Python, pandas and NumPy.<br>
 **AI and NLP:** Hugging Face, spaCy, PyTorch and scikit-learn.<br>
-**RAG and LLMs:** LangChain, LlamaIndex, Chroma, OpenRouter.<br>
-**AI agents:** LangGraph and Smolagents.<br>
-**Backend:** FastAPI and Docker<br>
+**RAG and LLMs:** LangChain, Chroma, OpenRouter.<br>
+**AI agents:** LangGraph<br>
+**Backend and Infra:** FastAPI, Docker, Render <br>
 **Prototyping:** Streamlit.<br>
-**Data collection:** Beautiful Soup and Playwright.<br> -->
+**Data collection:** Beautiful Soup and Playwright.<br>
