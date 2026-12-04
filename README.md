@@ -39,6 +39,8 @@ Issues, feedback and pull requests are welcome. Each project's README covers set
 </p>
 
 **Languages and Data:** Python, SQL, Pandas, NumPy, Beautiful Soup, Playwright.<br>
-**AI, NLP and RAG:** PyTorch, Hugging Face, spaCy, scikit-learn, LangChain, LangGraph, ChromaDB.<br>
-**LLMs and Evaluation:** Hugging Face Inference API, OpenRouter, Groq, hybrid RAG (BM25 + RRF), LLM-as-a-Judge.<br>
-**Backend, Infrastructure and Databases:** FastAPI, Streamlit, Docker, GitHub Actions, PostgreSQL, SQLite, SQLAlchemy, Pytest, Git, uv.
+**AI and NLP:** PyTorch, Hugging Face, spaCy, scikit-learn.<br>
+**RAG and AI Agents:** LangChain, LangGraph, ChromaDB, hybrid RAG (BM25 + RRF).<br>
+**LLMs and Evaluation:** OpenRouter, Groq, LLM-as-a-Judge.<br>
+**Backend, Infrastructure and Databases:** FastAPI, Docker, GitHub Actions, PostgreSQL, SQLite, SQLAlchemy, Pytest, Git, uv.
+**Prototyping:** Streamlit.
