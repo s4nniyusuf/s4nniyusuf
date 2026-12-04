@@ -42,5 +42,5 @@ Issues, feedback and pull requests are welcome. Each project's README covers set
 **AI and NLP:** PyTorch, Hugging Face, spaCy, scikit-learn.<br>
 **RAG and AI Agents:** LangChain, LangGraph, ChromaDB, hybrid RAG (BM25 + RRF).<br>
 **LLMs and Evaluation:** OpenRouter, Groq, LLM-as-a-Judge.<br>
-**Backend, Infrastructure and Databases:** FastAPI, Docker, GitHub Actions, PostgreSQL, SQLite, SQLAlchemy, Pytest, Git, uv.
+**Backend, Infrastructure and Databases:** FastAPI, Docker, GitHub Actions, PostgreSQL, SQLite, SQLAlchemy, Pytest, Git, uv.<br>
 **Prototyping:** Streamlit.
