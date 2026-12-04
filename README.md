@@ -38,10 +38,7 @@ Issues, feedback and pull requests are welcome. Each project's README covers set
   <img src="assets/stack/fastapi.svg" alt="FastAPI" title="FastAPI" width="32" height="32" />
 </p>
 
-**Language and data:** Python, pandas and NumPy.<br>
-**AI and NLP:** Hugging Face, spaCy, PyTorch and scikit-learn.<br>
-**RAG and LLMs:** LangChain, Chroma, OpenRouter.<br>
-**AI agents:** LangGraph<br>
-**Backend and Infra:** FastAPI, Docker, Render <br>
-**Prototyping:** Streamlit.<br>
-**Data collection:** Beautiful Soup and Playwright.<br>
+**Languages and Data:** Python, SQL, Pandas, NumPy, Beautiful Soup, Playwright.<br>
+**AI, NLP and RAG:** PyTorch, Hugging Face, spaCy, scikit-learn, LangChain, LangGraph, ChromaDB.<br>
+**LLMs and Evaluation:** Hugging Face Inference API, OpenRouter, Groq, hybrid RAG (BM25 + RRF), LLM-as-a-Judge.<br>
+**Backend, Infrastructure and Databases:** FastAPI, Streamlit, Docker, GitHub Actions, PostgreSQL, SQLite, SQLAlchemy, Pytest, Git, uv.
